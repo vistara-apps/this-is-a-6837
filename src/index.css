@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: hsl(200 80% 50%);
+  --accent: hsl(160 70% 45%);
+  --bg: hsl(0 0% 10%);
+  --surface: hsl(0 0% 15%);
+  --on-surface: hsl(0 0% 90%);
+  --destructive: hsl(350 70% 50%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--on-surface);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--bg) 0%, hsl(0 0% 12%) 100%);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
